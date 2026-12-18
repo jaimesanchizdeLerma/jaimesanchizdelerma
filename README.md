@@ -1,28 +1,38 @@
 # Hi, I'm Jaime Sanchiz de Lerma 👋
 
-**CTO & Technical Founder | AI Systems & Full-Stack Architect**
+**AI Architect · Technical Pre-Sales · SaaS & Automation Builder**
 
-📍 Madrid, Spain · Building autonomous AI ecosystems, SaaS platforms, and multi-agent architectures.
+📍 Madrid, Spain · Building AI products, technical sales systems, and scalable SaaS platforms.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jaimesanchizdeLerma)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.core.system.py@gmail.com)
 
 ---
 
-## 🚀 What I'm Building
+## 🚀 Featured Projects
 
-I design and ship scalable AI products, cloud-ready SaaS platforms, and automation systems that turn complex ideas into production-ready ecosystems.
-
+- **Ojeador Diamante (Ojeador AI):** Local-first job search and application preparation platform for technical pre-sales roles. It discovers public job listings, ranks them with explainable rules, and prepares tailored CV highlights, cover letters, interview questions, and demos using Ollama.
 - **POVIA Ecosystem:** Modular AI and media automation platform with specialized services for billing, payments, accounts, LLM orchestration, studios, social growth, and delivery.
 - **Bot-Studio & MYAI:** B2B conversational agents for chat and voice, with an automated software storefront.
-- **Diamante Osmosis:** Pre-commercial, full-stack SaaS with React, Express, tRPC, MySQL, Drizzle ORM, Docker, and observability.
-- **JobHunter-AI:** Autonomous Python system for discovering, ranking, and applying to jobs through API and email workflows.
+- **Diamante Osmosis:** Full-stack SaaS built with React, Express, tRPC, MySQL, Drizzle ORM, Docker, and observability.
 
 ---
 
-## 🧠 Featured Ecosystem
+## 💎 Ojeador Diamante
 
-### POVIA
+A practical AI tool for technical pre-sales professionals who want quality over application volume.
+
+- Searches public job sources and ranks opportunities from 0–100
+- Uses explainable scoring rather than opaque model decisions
+- Runs locally with Ollama and keeps the candidate profile private
+- Generates honest, evidence-based cover letters and interview materials
+- Targets 25 focused applications per day instead of mass application
+
+**Technical stack:** Python, FastAPI, Ollama, SQLite, Docker, HTML/CSS, Word document generation
+
+---
+
+## 🧠 POVIA Ecosystem
 
 A modular, multi-service architecture for AI-generated media and automation.
 
@@ -80,7 +90,7 @@ A modular, multi-service architecture for AI-generated media and automation.
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7C7?style=for-the-badge&logo=netlify&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 
 - RESTful and event-driven microservices
@@ -94,11 +104,12 @@ A modular, multi-service architecture for AI-generated media and automation.
 
 ---
 
-## 💼 Business & Technical Strategy
+## 💼 Technical Pre-Sales & Strategy
 
-I combine hands-on engineering with commercial strategy:
+I combine hands-on engineering with commercial and technical sales thinking:
 
-- Technical product architecture
+- Technical product architecture and solution design
+- Pre-sales discovery and proof-of-concept demos
 - High-velocity MVP delivery
 - Multi-tenant SaaS development
 - Automated quality and deployment pipelines
@@ -119,29 +130,18 @@ I combine hands-on engineering with commercial strategy:
 - **Ship quickly:** Move from idea to production-ready MVP with minimal overhead.
 - **Automate verification:** Build end-to-end, API, billing, and smoke tests into every release.
 - **Design for scale:** Favor modular services, clear contracts, and observable systems.
-- **Bridge business and technology:** Align architecture with commercial and operational objectives.
+- **Bridge business and technology:** Align architecture with commercial and operational goals.
 - **Own the whole stack:** From product strategy and UI to infrastructure and AI orchestration.
 
 ---
 
 ## 📫 Let's Connect
 
-Open to conversations about AI engineering, technical partnerships, SaaS consulting, and founder collaborations.
+Open to technical pre-sales, solution engineering, AI engineering, SaaS consulting, and technical partnership opportunities.
 
-- 🤝 **Looking for:** AI engineering, technical partnerships, SaaS consulting, and founder collaborations
-- 📧 **Email:** [dev.core.system.py@gmail.com](mailto:dev.core.system.py@gmail.com) 
+- 🤝 **Looking for:** Madrid-based, remote, or EMEA opportunities in technical pre-sales and solution engineering
+- 📧 **Email:** [dev.core.system.py@gmail.com](mailto:dev.core.system.py@gmail.com)
 
 <!--
-**jaimesanchizdeLerma/jaimesanchizdelerma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+**jaimesanchizdeLerma/jaimesanchizdelerma** is a ✨ _special_ ✨ repository because its `README.md` appears on your GitHub profile.
 -->
