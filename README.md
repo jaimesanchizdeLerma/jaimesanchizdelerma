@@ -11,7 +11,7 @@
 
 ## 🚀 Featured Projects
 
-- **Ojeador Diamante (Ojeador AI):** Local-first job search and application preparation platform for technical pre-sales roles. It discovers public job listings, ranks them with explainable rules, and prepares tailored CV highlights, cover letters, interview questions, and demos using Ollama.
+- **[Ojeador Diamante (Ojeador AI)](https://github.com/jaimesanchizdeLerma/ojeador-diamante):** Local-first job search and application preparation platform for technical pre-sales roles. It discovers public job listings, ranks them with explainable rules, and prepares tailored CV highlights, cover letters, interview questions, and demos using Ollama.
 - **POVIA Ecosystem:** Modular AI and media automation platform with specialized services for billing, payments, accounts, LLM orchestration, studios, social growth, and delivery.
 - **Bot-Studio & MYAI:** B2B conversational agents for chat and voice, with an automated software storefront.
 - **Diamante Osmosis:** Full-stack SaaS built with React, Express, tRPC, MySQL, Drizzle ORM, Docker, and observability.
